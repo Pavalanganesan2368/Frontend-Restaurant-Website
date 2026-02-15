@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="./bootstrap-5.2.3-dist/css/bootstrap.min.css">
+     <link rel="stylesheet" href="./bootstrap-5.2.3-dist/css/bootstrap.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="./style.css">
+     <link rel="shortcut icon" href="./images/logo.jpg" type="image/x-icon">
+     <title>Restaurant</title>
+</head>
+
+<body>
+     <nav class="navbar fs-5 navbar-expand-lg navbar-dark px-lg-5 px-3" style="background:#2e2b38;">
+
+          <!-- Logo -->
+          <a class="navbar-brand d-flex align-items-center gap-2 fw-semibold" href="#">
+               <div class="logo-icon">▲</div>
+               Restaurant
+          </a>
+
+          <!-- Mobile Toggle -->
+          <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="offcanvas"
+               data-bs-target="#mobileMenu">
+               <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Desktop Menu -->
+          <div class="collapse navbar-collapse justify-content-center">
+               <ul class="navbar-nav gap-lg-4 text-center">
+                    <li class="nav-item"><a class="nav-link active text-purple" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#team">Team</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+               </ul>
+          </div>
+
+          <!-- Button -->
+          <button class="btn book-btn d-none d-lg-block">Book A Table</button>
+     </nav>
+
+     <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="mobileMenu">
+          <div class="offcanvas-header">
+               <h5 class="offcanvas-title">Restaurant</h5>
+               <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+          </div>
+
+          <div class="offcanvas-body text-center">
+               <a class="nav-link mb-3 active text-purple" href="#">Home</a>
+               <a class="nav-link mb-3" href="#about">About Us</a>
+               <a class="nav-link mb-3" href="#services">Services</a>
+               <a class="nav-link mb-3" href="#team">Team</a>
+               <a class="nav-link mb-3" href="#contact">Contact</a>
+
+               <button class="btn book-btn mt-3 w-100">Book A Table</button>
+          </div>
+     </div>
+
+
+     <section
+          class="container-fluid container-width d-flex flex-row justify-content-between align-items-center min-vh-100 p-5">
+          <div class="container text-center paragraph-section">
+               <h1 class="fs-1 text-center">Savor Every Bite. Savor Every Moment</h1>
+               <h6 class="h5 text-center my-3">Welcome to a dining experience where flavor, freshness, and hospitality
+                    come together. Whether it's your first visit or your hundredth, every plate is made to impress.</h6>
+               <button class="btn text-light fs-4 " style="background-color: #7c09ba;">EXPERIENCE THE FLAVOR</button>
+          </div>
+     </section>
+
+     <section class="container d-flex flex-column text-white justify-content-start p-5 align-items-center min-vh-100">
+          <h2 class="h1" id="about">About Us</h2>
+          <p class="text-center fs-4" style="color: #7e7e7e;">Our achievement story stands as a powerful testament to
+               teamwork and perseverance.
+               United, we have faced challenges, celebrated victories, and woven a narrative of growth and success.</p>
+          <button class="btn text-light fs-4" style="background-color: #7c09ba;">READ MORE</button>
+
+          <div class="container restaurant-image">
+               <img src="./images/restaurant-about-us.png" alt="">
+
+               <div class="container-experience d-flex justify-content-between align-items-center flex-wrap p-4">
+                    <div class="items">
+                         <i class="fas fa-file-contract"></i>
+                         <h2 class="text-center texts">7+</h2>
+                         <p class="h6">Years of Experience</p>
+                    </div>
+                    <div class="items">
+                         <i class="fa fa-list-ul" aria-hidden="true"></i>
+                         <h2 class="text-center texts">30k+</h2>
+                         <p class="h6">Dishes in Our Menu</p>
+                    </div>
+                    <div class="items">
+                         <i class="fas fa-hand-spock"></i>
+                         <h2 class="text-center texts">500k+</h2>
+                         <p class="h6">Customer Reviews</p>
+                    </div>
+                    <div class="items">
+                         <i class="fa fa-address-book"></i>
+                         <h2 class="text-center texts">30+</h2>
+                         <p class="h6">Happy Customer</p>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <section class="container min-vh-100 p-5">
+          <h2 class="text-center text-white mt-3" id="services">Crafting Moments, Serving You</h2>
+          <p class="text-center fs-4 display-8 my-4" style="color: #7e7e7e;">From unforgettable flavors to seamless
+               service, we’re here
+               to make every meal feel special. Whether you dine in, take out, or order online we’ve got your cravings
+               covered.</p>
+
+          <div class="container">
+               <div class="row justify-content-center gap-4">
+                    <div class="col-lg border border-dark rounded p-4">
+                         <img src="./images/free-blog-1.png" class="rounded" alt="">
+                         <h3 class="text-white mt-4">Buffet Service</h3>
+                         <p class="text-white">Navigate effortlessly with our intuitive design, optimized for all
+                              devices. Enjoy a seamless experience whether you're on a computer or mobile device.</p>
+                         <button class="btn text-light fs-6" style="background-color: #7c09ba;">READ MORE</button>
+                    </div>
+                    <div class="col-lg  border border-dark rounded p-4">
+                         <img src="./images/free-blog-2.png" class="rounded" alt="">
+                         <h3 class="text-white mt-4">Food delivery</h3>
+                         <p class="text-white">Enjoy a safe shopping experience with multiple payment options and SSL
+                              encryption. Your personal and financial information is always protected.</p>
+                         <button class="btn text-light fs-6" style="background-color: #7c09ba;">READ MORE</button>
+                    </div>
+
+                    <div class="col-lg border border-dark rounded p-4">
+                         <img src="./images/free-blog-3.png" class="rounded" alt="">
+                         <h3 class="text-white mt-4">Cafeteria</h3>
+                         <p class="text-white">Find products quickly with advanced filters, sorting options, and
+                              suggestion. Save time and effortlessly locate exactly what you need with ease.</p>
+                         <button class="btn text-light fs-6" style="background-color: #7c09ba;">READ MORE</button>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <section class="container box min-vh-100 p-5">
+          <div class="service-container p-4 rounded row mt-4">
+               <div class="content-section col-lg">
+                    <h1 class="text-white">Order Now & Satisfy Your Cravings</h1>
+                    <p class="text-white fs-5 my-4 text-justify">Let us bring the flavors you love straight to your
+                         door. From classic comfort dishes to chef-curated specials, every bite is made with care and
+                         delivered fresh. Skip the wait — your next favorite meal is just a click away.</p>
+                    <button class="btn text-light fs-5 my-4" style="background-color: #7c09ba;">READ MORE</button>
+               </div>
+               <div class="image-section col-lg ">
+                    <img class="rounded" src="./images/pizza.png" alt="">
+               </div>
+          </div>
+     </section>
+
+     <section class="form-container container min-vh-100 p-5">
+          <h2 class="text-white text-center" id="team">Get to Know Our Amazing Team</h2>
+          <p class="mt-4 text-center fs-4" style="color: #7e7e7e;">Meet the Passionate Experts Behind Our
+               Success and Learn More About Their Roles .</p>
+
+          <div class="container">
+               <div class="row gap-4">
+                    <div
+                         class="col-lg chef-container border border-dark rounded p-2 d-flex  justify-content-start align-items-center flex-column">
+                         <img src="./images/chef-1.png" alt="">
+                         <hr class="border border-dark">
+                         <h4 class="h4 mt-3 text-white">Cheyenne Workman</h4>
+                         <p class="text-white ">Head Chef</p>
+                         <p class="text-center text-white">A visionary leader driving innovation and collaboration.</p>
+                    </div>
+                    <div
+                         class="col-lg chef-container border border-dark rounded p-2 d-flex  justify-content-start align-items-center flex-column">
+                         <img src="./images/chef-4.png" alt="">
+                         <hr class="border border-dark">
+                         <h4 class="h4 mt-3 text-white">Cheyenne Workman</h4>
+                         <p class="text-white">Kitchen Manager</p>
+                         <p class="text-center text-white">Leading teams to build smart, scalable solutions.</p>
+                    </div>
+                    <div
+                         class="col-lg chef-container border border-dark rounded p-2 d-flex  justify-content-start align-items-center flex-column">
+                         <img src="./images/chef-3.png" alt="">
+                         <hr>
+                         <h4 class="h4 mt-3 text-white">Cheyenne Workman</h4>
+                         <p class="text-white">Sous Chef</p>
+                         <p class="text-center text-white">Crafting intuitive and engaging user experiences.</p>
+                    </div>
+                    <div
+                         class="col-lg chef-container border border-dark rounded p-2 d-flex  justify-content-start align-items-center flex-column">
+                         <img src="./images/chef-4.png" alt="">
+                         <hr class="border border-dark">
+                         <h4 class="h4 mt-3 text-white">Cheyenne Workman</h4>
+                         <p class="text-white">Culinary Director</p>
+                         <p class="text-center text-white">Bringing designs to life with seamless interfaces.</p>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <section class="container min-vh-100 p-5">
+          <h1 class="h1 text-center text-white" id="contact">Get in Touch to Reserve Your Table</h1>
+          <h4 class="h4 text-center mt-4" style="color: #7e7e7e;">Whether you're planning a casual dinner or a special
+               celebration, we're here to make your experience seamless.</h4>
+
+          <div class="forms-container mt-4 p-4 rounded">
+               <h2 class="mb-3 text-white px-4">Book a Table</h2>
+               <div class="container">
+                    <div class="row">
+                         <div class="col">
+                              <div class="col">
+                                   <div class="col col-sm m-2">
+                                        <label for="inputEmail4" class="form-label text-white">Name</label>
+                                        <div class="input-group">
+                                             <input type="text" class="form-control text-white bg-dark p-3"
+                                                  placeholder="Name" aria-label="Your Name">
+                                             <span class="input-group-text bg-dark text-white"
+                                                  id="basic-addon1">
+                                                  <i class="fa-solid fa-user"></i>
+                                             </span>
+                                        </div>
+                                   </div>
+                                   <div class="col col-sm m-2">
+                                        <label for="inputEmail4" class="form-label text-white">Phone Number</label>
+                                        <div class="input-group">
+                                             <input type="text" class="form-control text-white bg-dark p-3"
+                                                  placeholder="Phone Number" aria-label="Phone Number">
+                                             <span class="input-group-text bg-dark text-white"
+                                                  id="basic-addon1">
+                                                  <i class="fa-solid fa-phone"></i> 
+                                             </span>
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+
+                         <div class="col">
+                              <div class="col">
+                                   <div class="col col-lg m-2">
+                                        <label for="inputEmail4" class="form-label text-white">Date of Birth</label>
+                                        <div class="input-group">
+                                             <input type="text" class="form-control text-white bg-dark p-3"
+                                                  placeholder="Date of Birth" aria-label="Enter The Date">
+                                             <span class="input-group-text bg-dark text-white"
+                                                  id="basic-addon1">
+                                                  <i class="fa-solid far fa-calendar-alt"></i>
+                                             </span>
+                                        </div>
+                                   </div>
+                                   <div class="col col-lg m-2">
+                                        <label for="inputEmail4" class="form-label text-white">Time</label>
+                                        <div class="input-group">
+                                             <input type="text" class="form-control text-white bg-dark p-3"
+                                                  placeholder="Time" aria-label="Enter Time">
+                                             <span class="input-group-text bg-dark text-white"
+                                                  id="basic-addon1">
+                                                  <i class="fa-solid fa-clock"></i>
+                                             </span>
+                                        </div>
+                                   </div>
+                              </div>
+                         </div>
+                    </div>
+                    <div class="row">
+                         <div class="col col-sm m-2">
+                              <label for="inputEmail4" class="form-label text-white">Message</label>
+                              <div class="input-group">
+                                   <textarea name="" id="" style="width: 80%; resize: none;"
+                                        class="form-control text-white bg-dark p-3"
+                                        placeholder="Message"></textarea>
+                                   <span class="input-group-text bg-dark text-white" id="basic-addon1">
+                                        <fa class="fa-solid fa-message"></fa>
+                                   </span>
+                              </div>
+                         </div>
+                    </div>
+
+                    <div class="row">
+                         <div class="col col-sm">
+                              <button class="btn m-2 fs-6 text-light"
+                                   style="background-color: #7c09ba; width: 100%;">Book a Reservation</button>
+                         </div>
+                    </div>
+               </div>
+          </div>
+     </section>
+
+     <footer class="container-fluid min-vh-10">
+          <hr class="border border-1">
+          <h6 class="text-center text-light h6">&copy; 2025 <span style="color: #7c09ba;">Restaurant </span>Made with
+               Web Technology Project</h6>
+     </footer>
+     <script src="./bootstrap-5.2.3-dist/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>

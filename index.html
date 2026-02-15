@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="./bootstrap-5.2.3-dist/css/bootstrap.min.css">
+     <link rel="stylesheet" href="./bootstrap-5.2.3-dist/css/bootstrap.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+          integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link rel="stylesheet" href="./style.css">
+     <link rel="shortcut icon" href="./images/logo.jpg" type="image/x-icon">
+     <title>Login-Form Restaurant Website</title>
+</head>
+
+<body>
+     <div class="container-fluid bg-dark min-vh-100 d-flex justify-content-center align-items-center">
+          <form action="" id="loginForm" class="login-container p-3 needs-validation" novalidate>
+               <h2 class="text-white text-center mb-3">Login</h2>
+               
+               <label for="inputEmail4" class="form-label text-white my-3">Enter Your Username</label>
+               <div class="input-group">
+                    <span class="input-group-text bg-dark text-white" id="basic-addon1">
+                         <i class="fa-solid fa-user"></i>
+                    </span>
+                    <input type="text" class="form-control text-white bg-dark p-3" placeholder="Enter Your Username..."
+                         aria-label="Your Name" id="username" minlength="4" required>
+                    <div class="invalid-feedback">
+                         Username must be at least 4 characters.
+                    </div>
+               </div>
+
+               <label for="inputEmail4" class="form-label text-white my-3">Enter Your Password</label>
+               <div class="input-group">
+                    <span class="input-group-text bg-dark text-white" id="basic-addon1">
+                         <i class="fa-solid fa-key"></i>
+                    </span>
+                    <input type="password" class="form-control text-white bg-dark p-3" placeholder="Enter Your Password..."
+                         aria-label="Your Name" id="password" minlength="6" required>
+                    <div class="invalid-feedback">
+                         Password must be at least 6 characters.
+                    </div>
+               </div>
+
+               <input type="submit" class="btn mt-4 fs-5 text-white" value="Login" style="background-color: blueviolet; width: 100%;">
+
+               <div id="result" class="text-center mt-3 fw-bold"></div>
+          </form>
+     </div>
+     <script src="./script.js"></script>
+</body>
+
+</html>

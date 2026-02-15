@@ -1,0 +1,183 @@
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+html {
+     scroll-behavior: smooth;
+}
+
+body {
+     min-width: 100%;
+     min-height: 100%;
+     background-color: #000;
+     position: relative;
+}
+
+.container-width {
+     color: #fff;
+     font-weight: 700;
+     font-size: 2.5rem;
+     background: radial-gradient(#2d2234, #1a0f2c);
+}
+
+.paragraph-section {
+     position: relative;
+     z-index: 1;
+}
+
+.restaurant-image {
+     display: flex;
+     justify-content: center;
+     flex-direction: column;
+}
+
+.restaurant-image img { 
+     max-width: 100%;
+     height: auto;
+     border-radius: 10px;
+     margin-top: 1.2rem;
+}
+
+.container-experience {
+     width: 100%;
+     max-width: 850px;
+     margin: 0 auto;
+     justify-content: center;
+     border-radius: 15px;
+     background-color: #1d1d1d;
+     margin-top: 1.1rem;
+}
+
+.navbar-toggler-icon {
+     color: #fff;
+}
+
+.fa-file-contract, 
+.fa-list-ul,
+.fa-hand-spock,
+.fa-address-book {
+     width: 100%; 
+     text-align: center; 
+     font-size: 1.9rem; 
+     color: #992bd5; 
+     font-weight: 700;
+     margin-bottom: 0.9rem;
+}
+
+.texts {
+     font-size: 1.9rem; 
+     color: #992bd5; 
+     font-weight: 700;
+}
+
+.row .col-3 {
+     overflow: hidden;
+}
+
+.col-lg img {
+     max-width: 100%;
+     height: auto;
+}
+
+.service-container {
+     width: 100%;
+     background: linear-gradient(to right, #222121, #222222);
+}
+
+.box {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+
+.image-section {
+     max-width: 100%;
+     height: auto;
+}
+
+.chef-container img {
+     max-width: 100%;
+     height: auto;
+}
+
+.forms-container {
+     max-width: 950px;
+     min-height: 350px;
+     margin: 0 auto;
+     background-color: #242424;
+}
+
+/* NAVBAR */
+.navbar{
+    background:#2e2b38;
+    color:white;
+    padding:14px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* LOGO */
+.logo {
+    display:flex;
+    align-items:center;
+    gap:10px;
+    font-size:20px;
+    font-weight:600;
+}
+
+.logo-icon {
+    width:32px;
+    height:32px;
+    background:#7b4dff;
+    border-radius:8px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+.logo-icon {
+    width:34px;
+    height:34px;
+    background:#7b4dff;
+    border-radius:10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+}
+
+.nav-link {
+    color:#d0d0d0 !important;
+    font-weight:500;
+}
+
+.nav-link:hover {
+    color:white !important;
+}
+
+.text-purple {
+    color:#9b7cff !important;
+}
+
+.book-btn {
+    background:#7b4dff;
+    color:white;
+    border-radius:10px;
+    padding:10px 18px;
+    border:none;
+}
+
+.book-btn:hover{
+    background:#6a3fff;
+}
+
+.login-container {
+     min-width: 500px;
+     max-height: 500px;
+     border: 2px solid #4f4d4d;
+     border-radius: 10px;
+}
